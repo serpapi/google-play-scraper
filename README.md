@@ -140,8 +140,8 @@ The API response also includes:
 - `serpapi_pagination`: Navigation links for result pages
 
 ## Tutorial
-[Scrape Google Play Store App in Python](https://serpapi.com/blog/scrape-google-play-store-app-in-python/)
-[Google Play Store: How to Research the Market](https://serpapi.com/blog/google-play-store-how-to-research-the-market/)
+- [Scrape Google Play Store App in Python](https://serpapi.com/blog/scrape-google-play-store-app-in-python/)
+- [Google Play Store: How to Research the Market](https://serpapi.com/blog/google-play-store-how-to-research-the-market/)
 
 ## Use cases
 Here are some use cases for the Google Play Store API:
