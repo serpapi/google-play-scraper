@@ -152,6 +152,10 @@ Here are some use cases for the Google Play Store API:
 - Track app rankings on top charts over time.
 - Analyze app metadata for ASO (App Store Optimization) research.
 - Build competitive intelligence dashboards for mobile app markets.
+  
+## Related scraper
+- [Google Play Product Scraper](https://github.com/serpapi/google-play-app-scraper)
+- [Google Play Reviews Scraper](https://github.com/serpapi/google-play-reviews-scraper)
 
 ## Contacts
 Feel free to reach out via `contact@serpapi.com`.
